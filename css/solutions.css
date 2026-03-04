@@ -62,7 +62,20 @@ body {
     content: "\1F525";
     margin-bottom: 5px;
     font-size: 40px; 
+}
+/*  */
+.stats-grid:last-child{
+    background-image: linear-gradient(to right, #5a5ae8, #62338b);
+}
+/*  */
+.stat-label:last-child{
+	color: white;
 } 
+/*  */
+.stats-grid:hover {
+	box-shadow: 0 5px 5px 5px black;
+	cursor: pointer;
+}
 
 /* Workout Plans */
 .section-title {
