@@ -139,7 +139,7 @@ body {
 	color: white;
 }
 /*  */
-.workout-plan:nth-child(3) {
+.workout-plan:nth-child(odd) {
     background-color: rgb(242, 242, 153);
 	border-left: 5px solid rgb(247, 175, 41);
 }
@@ -162,6 +162,21 @@ body {
 .exercise-reps {
 	color: #666;
 	font-size: 0.9rem;
+}
+
+.exercise-item:first-child {
+	background-color: rgb(213, 251, 213);
+	border-left: 4px solid rgb(23, 183, 23);
+}
+/*  */
+.exercise-item:last-child{
+	background-color: rgb(213, 251, 213);
+	border-left: 4px solid rgb(23, 183, 23);
+}
+/*  */
+.exercise-item:nth-child(even)::before {
+	content: "\26A1";
+    margin-bottom: 5px;
 }
 
 /* Goals Section */
