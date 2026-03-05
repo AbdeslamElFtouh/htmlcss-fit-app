@@ -220,6 +220,16 @@ body {
 	margin-top: 15px;
 }
 
+/*  */
+input:focus {
+  border: 2px solid blue;
+  box-shadow: 0 3px 3px 3px rgb(3, 3, 88);
+}
+
+select:focus {
+  border: 2px solid blue;
+  box-shadow: 0 3px 3px 3px rgb(3, 3, 88);
+}
 /* Progress Bar */
 .progress-section {
 	background: white;
