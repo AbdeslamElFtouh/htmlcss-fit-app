@@ -173,6 +173,7 @@ body {
 	background-color: rgb(213, 251, 213);
 	border-left: 4px solid rgb(23, 183, 23);
 }
+
 /*  */
 .exercise-item:nth-child(even)::before {
 	content: "\26A1";
@@ -224,12 +225,15 @@ body {
 input:focus {
   border: 2px solid blue;
   box-shadow: 0 3px 3px 3px rgb(3, 3, 88);
+  transition: box-shadow 0,5s linear;
 }
 
 select:focus {
-  border: 2px solid blue;
-  box-shadow: 0 3px 3px 3px rgb(3, 3, 88);
+  border: 2px solid rgb(72, 102, 255);
+  box-shadow: 0 3px 3px 3px rgb(36, 36, 110);
+  transition: box-shadow 0,5s linear;
 }
+
 /* Progress Bar */
 .progress-section {
 	background: white;
